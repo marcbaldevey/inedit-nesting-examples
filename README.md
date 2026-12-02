@@ -6,8 +6,8 @@ your own web page. It runs entirely in the browser; the print PDF is generated b
 This repository holds the documentation and working examples. The editor itself is served by Inèdit Connect:
 
 ```html
-<link rel="stylesheet" href="https://nreservice.inedit.com/api/static/nesting/0.1.4/nesting.css" />
-<script src="https://nreservice.inedit.com/api/static/nesting/0.1.4/nesting.global.js"></script>
+<link rel="stylesheet" href="https://nreservice.inedit.com/api/static/nesting/0.1.5/nesting.css" />
+<script src="https://nreservice.inedit.com/api/static/nesting/0.1.5/nesting.global.js"></script>
 ```
 
 ## Contents
@@ -41,3 +41,7 @@ Generating the PDF needs an Inèdit Connect account and an access token. Put it 
 
 The examples and the guide in this repository are released under the [MIT License](LICENSE): copy and adapt them freely.
 This does not cover the nesting editor itself (the files served by Inèdit Connect), nor the Inèdit Connect service.
+
+The nesting editor has its own license, published next to each version (`…/static/nesting/<version>/LICENSE`) and
+included in its npm packages: MIT with an attribution condition. The "Powered by neoStampa · inedit.com" logo that the
+editor draws in the canvas must stay visible and unaltered.

@@ -36,7 +36,7 @@ Vue is a *peer dependency*: the component uses your app's Vue, it does not bring
 ## 2. Installation
 
 ```sh
-npm install https://nreservice.inedit.com/api/static/nesting/0.1.4/inedit-nesting-vue-0.1.4.tgz
+npm install https://nreservice.inedit.com/api/static/nesting/0.1.5/inedit-nesting-vue-0.1.5.tgz
 # pnpm add … and yarn add … take the same URL
 ```
 

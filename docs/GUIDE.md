@@ -72,8 +72,8 @@ Each version is published as these files:
 ### With a `<script>` tag (no build step)
 
 ```html
-<link rel="stylesheet" href="https://nreservice.inedit.com/api/static/nesting/0.1.4/nesting.css" />
-<script src="https://nreservice.inedit.com/api/static/nesting/0.1.4/nesting.global.js"></script>
+<link rel="stylesheet" href="https://nreservice.inedit.com/api/static/nesting/0.1.5/nesting.css" />
+<script src="https://nreservice.inedit.com/api/static/nesting/0.1.5/nesting.global.js"></script>
 <script>
   const { NestingEditor } = window.IneditNesting;
 </script>
@@ -87,7 +87,7 @@ The ES module loads the same way from a `<script type="module">`:
 
 ```html
 <script type="module">
-  import { NestingEditor } from "https://nreservice.inedit.com/api/static/nesting/0.1.4/nesting.js";
+  import { NestingEditor } from "https://nreservice.inedit.com/api/static/nesting/0.1.5/nesting.js";
 </script>
 ```
 
@@ -96,7 +96,7 @@ The ES module loads the same way from a `<script type="module">`:
 Each version is also published as npm packages, at the same address. Install from the URL:
 
 ```sh
-npm install https://nreservice.inedit.com/api/static/nesting/0.1.4/inedit-nesting-ui-0.1.4.tgz
+npm install https://nreservice.inedit.com/api/static/nesting/0.1.5/inedit-nesting-ui-0.1.5.tgz
 # pnpm add … and yarn add … take the same URL
 ```
 
@@ -110,9 +110,9 @@ and version ranges (`^0.1.0`) do not apply to URL installs.
 
 Each package stands alone: it has no dependencies, so it installs the same way with npm, pnpm and yarn. The editor
 already includes the nesting engine. `@inedit/nesting-core` on its own (nesting without the user interface, see
-[section 10](#10-exporting-the-nest-as-json)) is at `…/0.1.4/inedit-nesting-core-0.1.4.tgz`.
+[section 10](#10-exporting-the-nest-as-json)) is at `…/0.1.5/inedit-nesting-core-0.1.5.tgz`.
 
-For Vue 3 there is a ready-made component, `@inedit/nesting-vue`, at `…/0.1.4/inedit-nesting-vue-0.1.4.tgz`
+For Vue 3 there is a ready-made component, `@inedit/nesting-vue`, at `…/0.1.5/inedit-nesting-vue-0.1.5.tgz`
 (it includes the editor; see [Vue 3](#vue-3)).
 
 ## 4. Quick start
@@ -624,6 +624,7 @@ You can redefine `.inn--dark` too, or switch it yourself following your site's t
 |---|---|
 | `.inn` | Root. `.inn--dark`, `.inn--readonly` modifiers. |
 | `.inn-stage`, `.inn-toolbar`, `.inn-tool`, `.inn-viewport`, `.inn-overlay` | Canvas area, its toolbar and buttons, the drawing, loading/error messages. |
+| `.inn-brand` | The "Powered by neoStampa" logo. Must stay visible: see below. |
 | `.inn-page`, `.inn-piece`, `.inn-piece--selected`, `.inn-cut`, `.inn-cut--selected`, `.inn-cut--locked`, `.inn-cut--overlap`, `.inn-pin` | SVG drawing: page, pieces, cut lines, pin badges. |
 | `.inn-panel`, `.inn-panel__title`, `.inn-field`, `.inn-field__label`, `.inn-input`, `.inn-select`, `.inn-checkbox` | Side panel and its fields. |
 | `.inn-button`, `.inn-button--primary`, `.inn-button--text`, `.inn-icon-button` | Buttons. |
@@ -638,6 +639,13 @@ The editor fills its element (`width: 100%; height: 100%`, minimum 420 px tall).
 760 px, whatever the window size, the panel moves under the canvas and the editor scrolls inside its box.
 
 To start from scratch, do not load `nesting.css` and style the classes above yourself.
+
+### The "Powered by neoStampa" logo
+
+The editor draws a small "Powered by neoStampa · inedit.com" logo in the canvas's bottom-right corner (`.inn-brand`), on top
+of the artwork. It lets clicks through, so it never gets in the way. The editor's license requires it to stay **visible,
+legible and unaltered**: do not hide, cover, shrink or replace it, whether with CSS or in any other way. The license comes
+with every version (`LICENSE`, next to `nesting.js`) and inside the npm packages.
 
 ## 13. Languages and texts
 
@@ -745,7 +753,7 @@ export function Nesting({ items, options, onChange }) {
 Use the Vue component, `@inedit/nesting-vue`. It includes the editor and loads its CSS:
 
 ```sh
-npm install https://nreservice.inedit.com/api/static/nesting/0.1.4/inedit-nesting-vue-0.1.4.tgz
+npm install https://nreservice.inedit.com/api/static/nesting/0.1.5/inedit-nesting-vue-0.1.5.tgz
 ```
 
 ```vue
