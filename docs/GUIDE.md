@@ -645,7 +645,7 @@ To start from scratch, do not load `nesting.css` and style the classes above you
 The editor draws a small "Powered by neoStampa · inedit.com" logo in the canvas's bottom-right corner (`.inn-brand`), on top
 of the artwork. It lets clicks through, so it never gets in the way. The editor's license requires it to stay **visible,
 legible and unaltered**: do not hide, cover, shrink or replace it, whether with CSS or in any other way. The license comes
-with every version (`LICENSE`, next to `nesting.js`) and inside the npm packages.
+with every version (`LICENSE.txt`, next to `nesting.js`) and inside the npm packages.
 
 ## 13. Languages and texts
 

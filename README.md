@@ -42,6 +42,6 @@ Generating the PDF needs an Inèdit Connect account and an access token. Put it 
 The examples and the guide in this repository are released under the [MIT License](LICENSE): copy and adapt them freely.
 This does not cover the nesting editor itself (the files served by Inèdit Connect), nor the Inèdit Connect service.
 
-The nesting editor has its own license, published next to each version (`…/static/nesting/<version>/LICENSE`) and
+The nesting editor has its own license, published next to each version (`…/static/nesting/<version>/LICENSE.txt`) and
 included in its npm packages: MIT with an attribution condition. The "Powered by neoStampa · inedit.com" logo that the
 editor draws in the canvas must stay visible and unaltered.
